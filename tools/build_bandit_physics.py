@@ -1,4 +1,5 @@
-﻿import argparse
+#Includes bandit inertia, collision and mass
+import argparse
 import copy
 import json
 import numpy as np
